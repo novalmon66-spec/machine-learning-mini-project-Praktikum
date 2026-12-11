@@ -10,6 +10,7 @@ Repository ini mengumpulkan notebook praktikum dan mini project dalam format **J
 |---|---|
 | Nama | **Novalindra Saputra** |
 | NPM | **202343500150** |
+| KELAS | **R7B** |
 | Program Studi | Teknik Informatika |
 | Perguruan Tinggi | Universitas Indraprasta PGRI |
 | Mata Kuliah | Machine Learning |
